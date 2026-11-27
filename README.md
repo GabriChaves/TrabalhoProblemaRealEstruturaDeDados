@@ -154,8 +154,8 @@ gcc main.c -o atendimento
 ### 📁 Arquivos do repositório
 
 ```
-├── main.c        # código-fonte do sistema
-├── README.md     # situação-problema, comparação e justificativa
+├── main.c                                                           # código-fonte do sistema
+├── README.md                                                        # situação-problema, comparação e justificativa
 └── EstruturaDeDados-TrabalhoProblemaReal-FilaDeAtendimento.pdf      # apresentação do trabalho
 ```
 
