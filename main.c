@@ -148,11 +148,12 @@ int main() {
         }
 
     } while (opcao != 0);
-    
+
     while (lista != NULL) {
         Cadastro *temp = lista;
         lista = lista->prox;
         free(temp);
     }
+
     return 0;
 }
