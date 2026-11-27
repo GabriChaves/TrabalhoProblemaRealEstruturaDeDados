@@ -10,6 +10,7 @@ typedef struct Cadastro {
 } Cadastro;
 
 int main() {
+
     char fila[MAX][50];
     int inicio = 0, fim = 0;
     int quantidade = 0;
@@ -34,6 +35,7 @@ int main() {
 
         if (scanf("%d", &opcao) != 1) {
             printf("Opcao invalida!\n");
+
             while (getchar() != '\n');
             continue;
         }
@@ -41,6 +43,7 @@ int main() {
         getchar();
 
         switch (opcao) {
+
             case 1: {
                 if (quantidade == MAX) {
                     printf("Fila cheia!\n");
@@ -84,6 +87,7 @@ int main() {
                     printf("Nao e possivel registrar outro atendimento.\n");
                 }
                 else {
+
                     topo++;
                     strcpy(historico[topo], fila[inicio]);
 
@@ -93,7 +97,7 @@ int main() {
                     quantidade--;
                 }
                 break;
-            
+
             case 3:
                 printf("\nPessoas aguardando:\n");
 
@@ -144,12 +148,11 @@ int main() {
         }
 
     } while (opcao != 0);
-
+    
     while (lista != NULL) {
         Cadastro *temp = lista;
         lista = lista->prox;
         free(temp);
     }
-
     return 0;
 }
