@@ -61,18 +61,28 @@ Caso seja necessário consultar os últimos atendimentos, o sistema apresenta pr
 **Impacto:** facilita a consulta do histórico de atendimentos.
 
 ## 📊 Comparação das Estruturas de Dados
--
-As três estruturas possuem características diferentes e podem ser utilizadas de acordo com a necessidade do sistema.
 
-| Estrutura | Principal função |
-|---|---|
-| Fila | Organizar atendimentos |
-| Lista | Guardar cadastros |
-| Pilha | Guardar histórico |
+As três estruturas possuem características diferentes. A comparação considera o custo das operações e a facilidade de utilização em nosso sistema.
 
-- **Fila:** melhor para organizar pessoas por ordem de chegada.
-- **Lista Encadeada:** melhor para armazenar registros de forma dinâmica.
-- **Pilha:** melhor para consultar os últimos atendimentos realizados.
+| Critério | Fila | Lista Encadeada | Pilha |
+|---|---|---|---|
+| Inserção | O(1) | O(1) | O(1) |
+| Remoção | O(1) | O(n)* | O(1) |
+| Busca | O(n) | O(n) | O(n) |
+| Organização | FIFO | Sequencial | LIFO |
+| Acesso | Início e final | Percurso dos nós | Topo |
+| Implementação | Fácil | Média | Fácil |
+| Memória | Fixa | Dinâmica | Fixa |
+
+*Na lista encadeada, considera-se a remoção de um elemento por busca. A remoção do primeiro nó custa O(1).
+
+### Análise comparativa
+
+- **Fila:** apresenta bom desempenho para inserção e remoção, sendo ideal para organizar pessoas pela ordem de chegada.
+- **Lista Encadeada:** permite adicionar cadastros dinamicamente, sem precisar definir um limite fixo de elementos.
+- **Pilha:** permite registrar e consultar rapidamente os últimos atendimentos realizados.
+
+Cada estrutura possui uma finalidade diferente, mas todas contribuem para o funcionamento do sistema.
 
 ## ⭐ Qual é a melhor Estrutura de Dados?
 -
