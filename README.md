@@ -156,7 +156,7 @@ gcc main.c -o atendimento
 ```
 ├── main.c        # código-fonte do sistema
 ├── README.md     # situação-problema, comparação e justificativa
-└── (slides)      # apresentação do trabalho
+└── EstruturaDeDados-TrabalhoProblemaReal-FilaDeAtendimento.pdf      # apresentação do trabalho
 ```
 
 A implementação demonstra na prática como diferentes Estruturas de Dados podem trabalhar juntas para resolver um problema real.
