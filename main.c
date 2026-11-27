@@ -2,7 +2,7 @@
 #include <stdlib.h>
 #include <string.h>
 
-#define MAX 100       /* capacidade da fila de espera */
+#define MAX 100       
 #define TAM_NOME 50
 
 typedef struct {
